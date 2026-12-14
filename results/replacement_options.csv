@@ -1,0 +1,7 @@
+"option","name","playerID","AB","OBP","salary","trio_AB","trio_mean_OBP","trio_salary"
+"Highest mean OBP","Barry Bonds","bondsba01",476,0.515,10300000,1643,0.449,10805000
+"Highest mean OBP","Lance Berkman","berkmla01",577,0.43,305000,1643,0.449,10805000
+"Highest mean OBP","Albert Pujols","pujolal01",590,0.403,200000,1643,0.449,10805000
+"Cheapest","Albert Pujols","pujolal01",590,0.403,200000,1750,0.389,630000
+"Cheapest","Doug Mientkiewicz","mientdo01",543,0.387,215000,1750,0.389,630000
+"Cheapest","Juan Pierre","pierrju01",617,0.378,215000,1750,0.389,630000
